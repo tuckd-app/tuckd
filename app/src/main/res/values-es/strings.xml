@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tuckd</string>
+    <string name="app_tagline">Tu armario inteligente</string>
+
+    <!-- Common -->
+    <string name="btn_back">Atrás</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_delete">Eliminar</string>
+    <string name="btn_done">Listo</string>
+    <string name="btn_continue">Continuar</string>
+    <string name="btn_next">Siguiente</string>
+    <string name="btn_skip">Omitir</string>
+    <string name="btn_retry">Reintentar</string>
+    <string name="btn_apply">Aplicar</string>
+    <string name="label_premium">Premium</string>
+    <string name="msg_offline">Sin conexión · los cambios se guardan localmente</string>
+
+    <!-- Auth -->
+    <string name="auth_sign_in_prompt">Inicia sesión para empezar</string>
+    <string name="auth_sign_in_google">Iniciar sesión con Google</string>
+    <string name="auth_privacy_policy">Política de privacidad</string>
+    <string name="auth_terms">Términos de servicio</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_page1_title">Encuentra cualquier cosa al instante</string>
+    <string name="onboarding_page1_subtitle">Fotografía tu ropa, añade etiquetas y ubicación. No más buscar prendas perdidas.</string>
+    <string name="onboarding_page2_title">Armario familiar compartido</string>
+    <string name="onboarding_page2_subtitle">Comparte tu armario con la familia. Los cambios son visibles para todos en tiempo real.</string>
+    <string name="onboarding_page3_title">7 días Premium gratis</string>
+    <string name="onboarding_page3_subtitle">Sincronización, acceso compartido y 3 fotos por prenda — disponible ahora. Sin compromiso.</string>
+    <string name="onboarding_cta_next">Siguiente</string>
+    <string name="onboarding_cta_create">Crear armario</string>
+    <string name="onboarding_join_code_title">Ingresar código de invitación</string>
+    <string name="onboarding_join_code_label">Código de invitación</string>
+    <string name="onboarding_join_code_action">Ingresar código de invitación</string>
+
+    <!-- Wardrobe Selector -->
+    <string name="wardrobe_selector_title">Mis armarios</string>
+    <string name="wardrobe_selector_empty_title">Sin armarios</string>
+    <string name="wardrobe_selector_empty_subtitle">Crea tu primer armario o únete a uno con una invitación</string>
+    <string name="wardrobe_create_btn">Crear armario</string>
+    <string name="wardrobe_join_btn_label">Unirse con código</string>
+    <string name="wardrobe_join_code_label">Código (8 caracteres)</string>
+    <string name="wardrobe_join_confirm">Unirse</string>
+    <string name="wardrobe_role_owner">Propietario</string>
+    <string name="wardrobe_items_count">%d prendas</string>
+
+    <!-- Wardrobe Edit -->
+    <string name="wardrobe_edit_title">Editar</string>
+    <string name="wardrobe_new_title">Nuevo armario</string>
+    <string name="wardrobe_icon_label">Icono</string>
+    <string name="wardrobe_name_label">Nombre *</string>
+    <string name="wardrobe_name_placeholder">Mi armario</string>
+    <string name="wardrobe_desc_label">Descripción (opcional)</string>
+    <string name="wardrobe_desc_placeholder">Ropa de verano, cápsula de trabajo…</string>
+    <string name="wardrobe_save_btn">Guardar</string>
+
+    <!-- Home -->
+    <string name="home_search_placeholder">Buscar en el armario…</string>
+    <string name="home_empty_title">El armario está vacío</string>
+    <string name="home_empty_subtitle">Añade tu primera prenda tocando «+»</string>
+    <string name="home_empty_cta">Añadir prenda</string>
+    <string name="home_no_results_title">Sin resultados</string>
+    <string name="home_no_results_subtitle">Prueba con otra búsqueda</string>
+    <string name="cd_toggle_view">Cambiar vista</string>
+    <string name="cd_members">Miembros</string>
+    <string name="cd_archive">Archivo</string>
+    <string name="cd_settings">Ajustes</string>
+    <string name="cd_add_item">Añadir prenda</string>
+    <string name="cd_search_clear">Limpiar</string>
+    <string name="cd_filters">Filtros</string>
+
+    <!-- Detail -->
+    <string name="detail_menu_archive">Archivar</string>
+    <string name="detail_menu_delete">Eliminar</string>
+    <string name="detail_delete_title">¿Eliminar prenda?</string>
+    <string name="detail_delete_message">Esta acción no se puede deshacer. La prenda y sus fotos serán eliminadas.</string>
+    <string name="detail_archived_msg">Movido al archivo</string>
+    <string name="detail_type_label">Tipo</string>
+    <string name="detail_size_label">Talla</string>
+    <string name="detail_season_label">Temporada</string>
+    <string name="detail_color_label">Color</string>
+    <string name="detail_brand_label">Marca</string>
+    <string name="detail_tags_label">Etiquetas</string>
+    <string name="detail_notes_label">Notas</string>
+    <string name="cd_edit">Editar</string>
+    <string name="cd_more_menu">Menú</string>
+
+    <!-- Add / Edit Item -->
+    <string name="addedit_add_title">Añadir prenda</string>
+    <string name="addedit_edit_title">Editar prenda</string>
+    <string name="addedit_photos_label">Fotos</string>
+    <string name="addedit_photo_btn">Foto</string>
+    <string name="addedit_name_label">Nombre *</string>
+    <string name="addedit_name_placeholder">Chaqueta vaquera azul</string>
+    <string name="addedit_type_label">Tipo *</string>
+    <string name="addedit_size_label">Talla</string>
+    <string name="addedit_location_label">Lugar de almacenamiento</string>
+    <string name="addedit_season_label">Temporada</string>
+    <string name="addedit_tags_label">Etiquetas</string>
+    <string name="addedit_color_label">Color</string>
+    <string name="addedit_brand_label">Marca</string>
+    <string name="addedit_notes_label">Notas</string>
+    <string name="addedit_photo_limit_msg">Máx. 1 foto en el plan gratuito. Mejora para 3 fotos</string>
+    <string name="cd_remove_photo">Eliminar foto</string>
+    <string name="cd_save">Guardar</string>
+    <string name="cd_remove_tag">Quitar etiqueta</string>
+    <string name="season_winter">Invierno</string>
+    <string name="season_spring">Primavera</string>
+    <string name="season_summer">Verano</string>
+    <string name="season_fall">Otoño</string>
+    <string name="season_all">Todo el año</string>
+
+    <!-- Archive -->
+    <string name="archive_title">Archivo</string>
+    <string name="archive_empty_title">El archivo está vacío</string>
+    <string name="archive_empty_subtitle">Las prendas archivadas aparecerán aquí</string>
+    <string name="archive_delete_title">¿Eliminar permanentemente?</string>
+    <string name="archive_delete_message">La prenda se eliminará sin posibilidad de recuperarla.</string>
+    <string name="cd_unarchive">Restaurar</string>
+    <string name="cd_delete_forever">Eliminar para siempre</string>
+
+    <!-- Members -->
+    <string name="members_title">Miembros</string>
+    <string name="members_empty_title">Sin miembros</string>
+    <string name="members_invite_btn">Invitar</string>
+    <string name="members_remove_title">¿Eliminar miembro?</string>
+    <string name="members_leave_title">¿Abandonar armario?</string>
+    <string name="members_leave_message">Perderás el acceso a este armario.</string>
+    <string name="members_leave_btn">Abandonar</string>
+    <string name="members_leave_action">Abandonar armario</string>
+    <string name="members_you">(tú)</string>
+    <string name="role_owner">Propietario</string>
+    <string name="role_admin">Administrador</string>
+    <string name="role_member">Miembro</string>
+    <string name="cd_invitations">Invitaciones</string>
+    <string name="cd_remove_member">Eliminar</string>
+
+    <!-- Invite Create -->
+    <string name="invite_create_title">Invitar</string>
+    <string name="invite_settings_title">Configuración de invitación</string>
+    <string name="invite_role_label">Rol del miembro</string>
+    <string name="invite_uses_label">Usos: %d</string>
+    <string name="invite_expiry_label">Expiración</string>
+    <string name="invite_expiry_24h">24h</string>
+    <string name="invite_expiry_3d">3 días</string>
+    <string name="invite_expiry_7d">7 días</string>
+    <string name="invite_expiry_unlimited">Sin expiración</string>
+    <string name="invite_create_btn">Crear invitación</string>
+    <string name="invite_created_title">¡Enlace creado!</string>
+    <string name="invite_link_label">Enlace</string>
+    <string name="invite_code_label">Código: %s</string>
+    <string name="invite_copy_code">Copiar código</string>
+    <string name="invite_share">Compartir</string>
+    <string name="invite_share_text">Únete a mi armario en Tuckd: %s</string>
+    <string name="invite_share_chooser">Compartir invitación</string>
+    <string name="invite_code_copied">Código copiado</string>
+
+    <!-- Invite Accept -->
+    <string name="invite_accept_loading">Verificando invitación…</string>
+    <string name="invite_invalid_title">Invitación no válida</string>
+    <string name="invite_invalid_default">El enlace ha expirado o ya fue utilizado.</string>
+    <string name="invite_wardrobe_title">Invitación al armario</string>
+    <string name="invite_role_prefix">Rol: %s</string>
+    <string name="invite_accept_btn">Aceptar invitación</string>
+    <string name="invite_decline_btn">Rechazar</string>
+    <string name="invite_enter_code_title">Ingresar código de invitación</string>
+    <string name="invite_code_hint">Código (8 caracteres)</string>
+    <string name="invite_find_btn">Buscar armario</string>
+    <string name="invite_wardrobe_default">Armario</string>
+
+    <!-- Access State -->
+    <string name="access_denied_title">Sin acceso</string>
+    <string name="access_denied_message">Has perdido el acceso a este armario. La invitación puede haber expirado o el propietario revocó el acceso.</string>
+    <string name="access_switch_wardrobe">Elegir otro armario</string>
+    <string name="access_sign_out">Cerrar sesión</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_section_account">Cuenta</string>
+    <string name="settings_profile_default">Perfil</string>
+    <string name="settings_subscription_title">Suscripción</string>
+    <string name="settings_subscription_premium">Premium activo</string>
+    <string name="settings_subscription_trial">Período de prueba</string>
+    <string name="settings_subscription_free">Plan gratuito</string>
+    <string name="settings_section_data">Datos y sincronización</string>
+    <string name="settings_data_title">Datos y copia de seguridad</string>
+    <string name="settings_data_subtitle">Exportar, importar, caché</string>
+    <string name="settings_section_app">App</string>
+    <string name="settings_prefs_title">Ajustes de interfaz</string>
+    <string name="settings_prefs_subtitle">Tema, vista de lista, idioma</string>
+    <string name="settings_section_support">Soporte</string>
+    <string name="settings_help_title">Ayuda y comentarios</string>
+    <string name="settings_help_subtitle">Preguntas frecuentes, contáctenos</string>
+    <string name="settings_legal_title">Privacidad y condiciones</string>
+    <string name="settings_legal_subtitle">Política, acuerdo de usuario</string>
+    <string name="settings_section_about">Acerca de</string>
+    <string name="settings_version_title">Versión</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Perfil</string>
+    <string name="profile_no_name">Sin nombre</string>
+    <string name="profile_sign_out_label">Cerrar sesión</string>
+    <string name="profile_sign_out_btn">Cerrar sesión</string>
+    <string name="profile_sign_out_title">¿Cerrar sesión?</string>
+    <string name="profile_sign_out_message">Los datos locales se conservarán. Se sincronizarán en tu próximo inicio de sesión.</string>
+    <string name="profile_delete_account">Eliminar cuenta</string>
+    <string name="profile_delete_title">¿Eliminar cuenta?</string>
+    <string name="profile_delete_message">Todos tus datos, armarios y fotos serán eliminados permanentemente. Esto no se puede deshacer.</string>
+    <string name="profile_delete_btn">Eliminar cuenta</string>
+
+    <!-- Preferences -->
+    <string name="prefs_title">Ajustes de interfaz</string>
+    <string name="prefs_section_appearance">Apariencia</string>
+    <string name="prefs_theme_title">Tema</string>
+    <string name="prefs_theme_system">Sistema</string>
+    <string name="prefs_theme_light">Claro</string>
+    <string name="prefs_theme_dark">Oscuro</string>
+    <string name="prefs_view_mode_title">Vista predeterminada del inventario</string>
+    <string name="prefs_view_grid">Cuadrícula</string>
+    <string name="prefs_view_list">Lista</string>
+    <string name="prefs_section_behavior">Comportamiento</string>
+    <string name="prefs_confirm_delete_title">Confirmar eliminación</string>
+    <string name="prefs_confirm_delete_subtitle">Preguntar antes de eliminar una prenda</string>
+    <string name="prefs_review_title">Solicitudes de valoración</string>
+    <string name="prefs_review_subtitle">Desactivar recordatorios para valorar la app</string>
+    <string name="dialog_theme_title">Tema</string>
+    <string name="dialog_view_mode_title">Vista predeterminada</string>
+
+    <!-- Data &amp; Backup -->
+    <string name="backup_title">Datos y copia de seguridad</string>
+    <string name="backup_section_backup">Copia de seguridad</string>
+    <string name="backup_export_title">Exportar datos (JSON)</string>
+    <string name="backup_export_subtitle">Guardar lista de prendas en el dispositivo</string>
+    <string name="backup_export_chooser">Exportar datos</string>
+    <string name="backup_section_storage">Almacenamiento</string>
+    <string name="backup_clear_cache_title">Limpiar caché de fotos</string>
+    <string name="backup_clear_cache_subtitle">Eliminar archivos temporales</string>
+    <string name="backup_section_sync">Sincronización</string>
+    <string name="backup_sync_title">Sincronizar ahora</string>
+    <string name="backup_sync_subtitle">Forzar carga de cambios</string>
+    <string name="backup_export_error">Error de exportación: %s</string>
+    <string name="backup_cache_cleared">Caché limpiada: %d MB liberados</string>
+
+    <!-- Help &amp; Feedback -->
+    <string name="help_title">Ayuda y comentarios</string>
+    <string name="help_section_faq">Preguntas frecuentes</string>
+    <string name="help_faq1_q">¿Cómo funciona la sincronización?</string>
+    <string name="help_faq1_a">Los datos se sincronizan automáticamente cuando hay internet. En modo sin conexión los cambios se guardan localmente y se suben cuando se restaura la conexión.</string>
+    <string name="help_faq2_q">¿Cómo invito a un familiar?</string>
+    <string name="help_faq2_a">Abre el armario → toca el icono de miembros → Invitar. Envía el enlace o código a la persona.</string>
+    <string name="help_faq3_q">¿Qué incluye el plan gratuito?</string>
+    <string name="help_faq3_a">50 prendas, 1 armario, 1 foto por prenda, solo almacenamiento local. La sincronización y el acceso compartido requieren Premium.</string>
+    <string name="help_faq4_q">¿Cómo cancelo mi suscripción?</string>
+    <string name="help_faq4_a">Ve a Google Play → Suscripciones → Tuckd → Cancelar. El acceso Premium permanece hasta el final del período pagado.</string>
+    <string name="help_section_contact">Contacto</string>
+    <string name="help_support_title">Contactar soporte</string>
+    <string name="help_support_subtitle">support@tuckd.app</string>
+    <string name="help_support_email_subject">Tuckd Support</string>
+    <string name="help_bug_title">Reportar un error</string>
+    <string name="help_bug_subtitle">GitHub Issues</string>
+    <string name="help_section_rate">Valorar la app</string>
+    <string name="help_rate_title">Valorar Tuckd</string>
+    <string name="help_rate_subtitle">Tu reseña nos ayuda a crecer</string>
+    <string name="help_section_oss">Código abierto</string>
+    <string name="help_github_title">GitHub</string>
+    <string name="help_github_subtitle">github.com/tuckdapp/tuckd</string>
+
+    <!-- Legal -->
+    <string name="legal_title">Privacidad y condiciones</string>
+    <string name="legal_section_docs">Documentos</string>
+    <string name="legal_privacy_title">Política de privacidad</string>
+    <string name="legal_terms_title">Términos de servicio</string>
+    <string name="legal_section_rights">Tus derechos</string>
+    <string name="legal_export_title">Exportar datos</string>
+    <string name="legal_export_subtitle">Descargar una copia de tus datos</string>
+    <string name="legal_delete_title">Eliminar cuenta y datos</string>
+    <string name="legal_delete_subtitle">Eliminar todo permanentemente</string>
+    <string name="legal_section_subscription">Suscripción</string>
+    <string name="legal_subscription_title">Términos de suscripción</string>
+    <string name="legal_subscription_subtitle">Facturación, renovación, cancelación a través de Google Play</string>
+    <string name="legal_section_oss">Licencias de código abierto</string>
+    <string name="legal_oss_title">Licencias de bibliotecas de código abierto</string>
+
+    <!-- Invite List -->
+    <string name="invite_list_title">Invitaciones</string>
+    <string name="invite_list_empty_title">No hay invitaciones activas</string>
+    <string name="invite_list_uses_format">%1$d/%2$d usos · %3$s</string>
+    <string name="invite_list_expires_format">Expira: %s</string>
+    <string name="invite_list_revoke_cd">Revocar</string>
+    <string name="invite_list_expired">Expirado</string>
+
+    <!-- Subscription Status -->
+    <string name="subscription_next_billing">Próximo cobro: %s</string>
+    <string name="subscription_trial_expires">Expira: %s</string>
+    <string name="subscription_trial_soon">Pronto</string>
+    <string name="subscription_free_limits">50 prendas · 1 foto · 1 armario</string>
+    <string name="subscription_upgrade_btn">Mejorar a Premium</string>
+    <string name="subscription_manage_google_play">Gestionar en Google Play</string>
+
+    <!-- Filter -->
+    <string name="filter_title">Filtros</string>
+    <string name="filter_reset">Restablecer</string>
+    <string name="filter_apply">Aplicar filtros</string>
+    <string name="filter_item_type">Tipo de prenda</string>
+    <string name="filter_location">Lugar de almacenamiento</string>
+    <string name="filter_size">Talla</string>
+    <string name="filter_tags">Etiquetas</string>
+    <string name="filter_show_archived">Mostrar archivadas</string>
+
+    <!-- Paywall -->
+    <string name="paywall_premium_title">Tuckd Premium</string>
+    <string name="paywall_trigger_item_limit">Límite de 50 prendas alcanzado. Mejora para almacenamiento ilimitado.</string>
+    <string name="paywall_trigger_photo_limit">El plan gratuito permite 1 foto por prenda. Mejora para 3 fotos.</string>
+    <string name="paywall_trigger_wardrobe_limit">Crea varios armarios con Premium.</string>
+    <string name="paywall_trigger_share">El acceso compartido al armario solo está disponible en Premium.</string>
+    <string name="paywall_trigger_trial_ending">Tu prueba Premium está terminando. Continúa sin interrupciones.</string>
+    <string name="paywall_trigger_manual">Desbloquea lo mejor de Tuckd</string>
+    <string name="paywall_feature_items">Prendas ilimitadas</string>
+    <string name="paywall_feature_photos">Hasta 3 fotos por prenda</string>
+    <string name="paywall_feature_sync">Sincronización entre dispositivos</string>
+    <string name="paywall_feature_family">Acceso compartido familiar</string>
+    <string name="paywall_feature_wardrobes">Hasta 10 armarios</string>
+    <string name="paywall_plan_annual">Plan anual</string>
+    <string name="paywall_plan_annual_price">$19,99 / año</string>
+    <string name="paywall_plan_annual_badge">Ahorra 44%</string>
+    <string name="paywall_plan_monthly">Plan mensual</string>
+    <string name="paywall_plan_monthly_price">$2,99 / mes</string>
+    <string name="paywall_start_btn">Comenzar Premium</string>
+    <string name="paywall_restore_btn">Restaurar compra</string>
+    <string name="paywall_legal_note">Cancela cuando quieras en Google Play.\nLa renovación automática se cancela 24 horas antes del fin del período.</string>
+    <!-- Localization cleanup: validation and fallback errors -->
+    <string name="error_generic">Error</string>
+    <string name="auth_sign_in_error">Error de inicio de sesión</string>
+    <string name="detail_item_not_found">Prenda no encontrada</string>
+    <string name="addedit_name_required">Introduce un nombre</string>
+    <string name="addedit_type_required">Indica el tipo de prenda</string>
+    <string name="addedit_no_active_wardrobe">No hay armario activo</string>
+    <string name="addedit_save_error">Error al guardar</string>
+    <string name="members_remove_message">%s perderá acceso al armario.</string>
+    <string name="invite_resolve_error">No se pudo encontrar la invitación</string>
+    <string name="invite_accept_error">Error al unirse</string>
+    <string name="paywall_purchase_error">Error de compra</string>
+    <string name="paywall_restore_not_found">Compra no encontrada</string>
+    <string name="wardrobe_name_required">Introduce el nombre del armario</string>
+</resources>

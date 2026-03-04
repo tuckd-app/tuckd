@@ -1,0 +1,13 @@
+# Copy this file to local.properties and fill in your values
+# DO NOT commit local.properties to version control
+
+# Android SDK path
+sdk.dir=/path/to/Android/sdk
+
+# Supabase project credentials (get from supabase.com > Project Settings > API)
+supabase.url=https://YOUR_PROJECT_ID.supabase.co
+supabase.anon_key=YOUR_SUPABASE_ANON_KEY
+
+# Google OAuth Web Client ID (from Google Cloud Console > Credentials)
+# Must be Web type (not Android), used for Supabase Google Sign-In
+google.web_client_id=YOUR_GOOGLE_WEB_CLIENT_ID.apps.googleusercontent.com

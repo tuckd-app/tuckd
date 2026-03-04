@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tuckd</string>
+    <string name="app_tagline">Akıllı gardırobunuz</string>
+
+    <!-- Common -->
+    <string name="btn_back">Geri</string>
+    <string name="btn_cancel">İptal</string>
+    <string name="btn_save">Kaydet</string>
+    <string name="btn_delete">Sil</string>
+    <string name="btn_done">Tamam</string>
+    <string name="btn_continue">Devam et</string>
+    <string name="btn_next">İleri</string>
+    <string name="btn_skip">Atla</string>
+    <string name="btn_retry">Tekrar dene</string>
+    <string name="btn_apply">Uygula</string>
+    <string name="label_premium">Premium</string>
+    <string name="msg_offline">Bağlantı yok · değişiklikler yerel olarak kaydedildi</string>
+
+    <!-- Auth -->
+    <string name="auth_sign_in_prompt">Başlamak için giriş yapın</string>
+    <string name="auth_sign_in_google">Google ile giriş yap</string>
+    <string name="auth_privacy_policy">Gizlilik Politikası</string>
+    <string name="auth_terms">Kullanım Koşulları</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_page1_title">Bir şeyi anında bulun</string>
+    <string name="onboarding_page1_subtitle">Kıyafetlerinizi fotoğraflayın, etiket ve depolama yeri ekleyin. Kayıp parçaları aramak yok.</string>
+    <string name="onboarding_page2_title">Aile gardırobu, paylaşımlı</string>
+    <string name="onboarding_page2_subtitle">Gardırobunuzu aileyle paylaşın. Değişiklikler herkese gerçek zamanlı görünür.</string>
+    <string name="onboarding_page3_title">7 gün ücretsiz Premium</string>
+    <string name="onboarding_page3_subtitle">Senkronizasyon, paylaşımlı erişim ve parça başına 3 fotoğraf — şu an kullanılabilir. Taahhüt yok.</string>
+    <string name="onboarding_cta_next">İleri</string>
+    <string name="onboarding_cta_create">Gardırob oluştur</string>
+    <string name="onboarding_join_code_title">Davet kodu girin</string>
+    <string name="onboarding_join_code_label">Davet kodu</string>
+    <string name="onboarding_join_code_action">Davet kodu girin</string>
+
+    <!-- Wardrobe Selector -->
+    <string name="wardrobe_selector_title">Gardıroplarım</string>
+    <string name="wardrobe_selector_empty_title">Gardırob yok</string>
+    <string name="wardrobe_selector_empty_subtitle">İlk gardırobunuzu oluşturun veya davet ile katılın</string>
+    <string name="wardrobe_create_btn">Gardırob oluştur</string>
+    <string name="wardrobe_join_btn_label">Kodla katıl</string>
+    <string name="wardrobe_join_code_label">Kod (8 karakter)</string>
+    <string name="wardrobe_join_confirm">Katıl</string>
+    <string name="wardrobe_role_owner">Sahip</string>
+    <string name="wardrobe_items_count">%d parça</string>
+
+    <!-- Wardrobe Edit -->
+    <string name="wardrobe_edit_title">Düzenle</string>
+    <string name="wardrobe_new_title">Yeni gardırob</string>
+    <string name="wardrobe_icon_label">Simge</string>
+    <string name="wardrobe_name_label">Ad *</string>
+    <string name="wardrobe_name_placeholder">Gardırobum</string>
+    <string name="wardrobe_desc_label">Açıklama (isteğe bağlı)</string>
+    <string name="wardrobe_desc_placeholder">Yaz kıyafetleri, iş kapsülü…</string>
+    <string name="wardrobe_save_btn">Kaydet</string>
+
+    <!-- Home -->
+    <string name="home_search_placeholder">Gardıropda ara…</string>
+    <string name="home_empty_title">Gardırob boş</string>
+    <string name="home_empty_subtitle">«+» tuşuna basarak ilk parçayı ekleyin</string>
+    <string name="home_empty_cta">Parça ekle</string>
+    <string name="home_no_results_title">Sonuç bulunamadı</string>
+    <string name="home_no_results_subtitle">Farklı bir arama deneyin</string>
+    <string name="cd_toggle_view">Görünümü değiştir</string>
+    <string name="cd_members">Üyeler</string>
+    <string name="cd_archive">Arşiv</string>
+    <string name="cd_settings">Ayarlar</string>
+    <string name="cd_add_item">Parça ekle</string>
+    <string name="cd_search_clear">Temizle</string>
+    <string name="cd_filters">Filtreler</string>
+
+    <!-- Detail -->
+    <string name="detail_menu_archive">Arşivle</string>
+    <string name="detail_menu_delete">Sil</string>
+    <string name="detail_delete_title">Parça silinsin mi?</string>
+    <string name="detail_delete_message">Bu işlem geri alınamaz. Parça ve fotoğrafları silinecektir.</string>
+    <string name="detail_archived_msg">Arşive taşındı</string>
+    <string name="detail_type_label">Tür</string>
+    <string name="detail_size_label">Beden</string>
+    <string name="detail_season_label">Sezon</string>
+    <string name="detail_color_label">Renk</string>
+    <string name="detail_brand_label">Marka</string>
+    <string name="detail_tags_label">Etiketler</string>
+    <string name="detail_notes_label">Notlar</string>
+    <string name="cd_edit">Düzenle</string>
+    <string name="cd_more_menu">Menü</string>
+
+    <!-- Add / Edit Item -->
+    <string name="addedit_add_title">Parça ekle</string>
+    <string name="addedit_edit_title">Parçayı düzenle</string>
+    <string name="addedit_photos_label">Fotoğraflar</string>
+    <string name="addedit_photo_btn">Fotoğraf</string>
+    <string name="addedit_name_label">Ad *</string>
+    <string name="addedit_name_placeholder">Mavi denim ceket</string>
+    <string name="addedit_type_label">Tür *</string>
+    <string name="addedit_size_label">Beden</string>
+    <string name="addedit_location_label">Depolama yeri</string>
+    <string name="addedit_season_label">Sezon</string>
+    <string name="addedit_tags_label">Etiketler</string>
+    <string name="addedit_color_label">Renk</string>
+    <string name="addedit_brand_label">Marka</string>
+    <string name="addedit_notes_label">Notlar</string>
+    <string name="addedit_photo_limit_msg">Ücretsiz planda max 1 fotoğraf. 3 fotoğraf için yükseltin</string>
+    <string name="cd_remove_photo">Fotoğrafı kaldır</string>
+    <string name="cd_save">Kaydet</string>
+    <string name="cd_remove_tag">Etiketi kaldır</string>
+    <string name="season_winter">Kış</string>
+    <string name="season_spring">İlkbahar</string>
+    <string name="season_summer">Yaz</string>
+    <string name="season_fall">Sonbahar</string>
+    <string name="season_all">Tüm mevsimler</string>
+
+    <!-- Archive -->
+    <string name="archive_title">Arşiv</string>
+    <string name="archive_empty_title">Arşiv boş</string>
+    <string name="archive_empty_subtitle">Arşivlenen parçalar burada görünecek</string>
+    <string name="archive_delete_title">Kalıcı olarak silinsin mi?</string>
+    <string name="archive_delete_message">Parça kurtarılamaz şekilde silinecektir.</string>
+    <string name="cd_unarchive">Geri yükle</string>
+    <string name="cd_delete_forever">Kalıcı sil</string>
+
+    <!-- Members -->
+    <string name="members_title">Üyeler</string>
+    <string name="members_empty_title">Üye yok</string>
+    <string name="members_invite_btn">Davet et</string>
+    <string name="members_remove_title">Üye çıkarılsın mı?</string>
+    <string name="members_leave_title">Gardırobdan ayrıl?</string>
+    <string name="members_leave_message">Bu gardıroba erişiminizi kaybedeceksiniz.</string>
+    <string name="members_leave_btn">Ayrıl</string>
+    <string name="members_leave_action">Gardırobdan ayrıl</string>
+    <string name="members_you">(siz)</string>
+    <string name="role_owner">Sahip</string>
+    <string name="role_admin">Yönetici</string>
+    <string name="role_member">Üye</string>
+    <string name="cd_invitations">Davetler</string>
+    <string name="cd_remove_member">Kaldır</string>
+
+    <!-- Invite Create -->
+    <string name="invite_create_title">Davet et</string>
+    <string name="invite_settings_title">Davet ayarları</string>
+    <string name="invite_role_label">Üye rolü</string>
+    <string name="invite_uses_label">Kullanım: %d</string>
+    <string name="invite_expiry_label">Geçerlilik süresi</string>
+    <string name="invite_expiry_24h">24s</string>
+    <string name="invite_expiry_3d">3 gün</string>
+    <string name="invite_expiry_7d">7 gün</string>
+    <string name="invite_expiry_unlimited">Süresiz</string>
+    <string name="invite_create_btn">Davet oluştur</string>
+    <string name="invite_created_title">Bağlantı oluşturuldu!</string>
+    <string name="invite_link_label">Bağlantı</string>
+    <string name="invite_code_label">Kod: %s</string>
+    <string name="invite_copy_code">Kodu kopyala</string>
+    <string name="invite_share">Paylaş</string>
+    <string name="invite_share_text">Tuckd\'deki gardırobuma katıl: %s</string>
+    <string name="invite_share_chooser">Daveti paylaş</string>
+    <string name="invite_code_copied">Kod kopyalandı</string>
+
+    <!-- Invite Accept -->
+    <string name="invite_accept_loading">Davet kontrol ediliyor…</string>
+    <string name="invite_invalid_title">Davet geçersiz</string>
+    <string name="invite_invalid_default">Bağlantı süresi dolmuş veya zaten kullanılmış.</string>
+    <string name="invite_wardrobe_title">Gardırob daveti</string>
+    <string name="invite_role_prefix">Rol: %s</string>
+    <string name="invite_accept_btn">Daveti kabul et</string>
+    <string name="invite_decline_btn">Reddet</string>
+    <string name="invite_enter_code_title">Davet kodu girin</string>
+    <string name="invite_code_hint">Kod (8 karakter)</string>
+    <string name="invite_find_btn">Gardırob bul</string>
+    <string name="invite_wardrobe_default">Gardırob</string>
+
+    <!-- Access State -->
+    <string name="access_denied_title">Erişim yok</string>
+    <string name="access_denied_message">Bu gardıroba erişiminizi kaybettiniz. Davet süresi dolmuş veya sahip erişimi iptal etmiş olabilir.</string>
+    <string name="access_switch_wardrobe">Başka bir gardırob seçin</string>
+    <string name="access_sign_out">Çıkış yap</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_section_account">Hesap</string>
+    <string name="settings_profile_default">Profil</string>
+    <string name="settings_subscription_title">Abonelik</string>
+    <string name="settings_subscription_premium">Premium aktif</string>
+    <string name="settings_subscription_trial">Deneme süresi</string>
+    <string name="settings_subscription_free">Ücretsiz plan</string>
+    <string name="settings_section_data">Veri ve Senkronizasyon</string>
+    <string name="settings_data_title">Veri ve Yedekleme</string>
+    <string name="settings_data_subtitle">Dışa aktar, içe aktar, önbellek</string>
+    <string name="settings_section_app">Uygulama</string>
+    <string name="settings_prefs_title">Arayüz ayarları</string>
+    <string name="settings_prefs_subtitle">Tema, liste görünümü, dil</string>
+    <string name="settings_section_support">Destek</string>
+    <string name="settings_help_title">Yardım ve Geri Bildirim</string>
+    <string name="settings_help_subtitle">SSS, bize ulaşın</string>
+    <string name="settings_legal_title">Gizlilik ve Koşullar</string>
+    <string name="settings_legal_subtitle">Politika, kullanıcı sözleşmesi</string>
+    <string name="settings_section_about">Hakkında</string>
+    <string name="settings_version_title">Sürüm</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_no_name">İsimsiz</string>
+    <string name="profile_sign_out_label">Çıkış yap</string>
+    <string name="profile_sign_out_btn">Çıkış yap</string>
+    <string name="profile_sign_out_title">Çıkış yapılsın mı?</string>
+    <string name="profile_sign_out_message">Yerel veriler korunacak. Bir sonraki girişinizde senkronize edilecek.</string>
+    <string name="profile_delete_account">Hesabı sil</string>
+    <string name="profile_delete_title">Hesap silinsin mi?</string>
+    <string name="profile_delete_message">Tüm verileriniz, gardıroplarınız ve fotoğraflarınız kalıcı olarak silinecek. Bu işlem geri alınamaz.</string>
+    <string name="profile_delete_btn">Hesabı sil</string>
+
+    <!-- Preferences -->
+    <string name="prefs_title">Arayüz ayarları</string>
+    <string name="prefs_section_appearance">Görünüm</string>
+    <string name="prefs_theme_title">Tema</string>
+    <string name="prefs_theme_system">Sistem</string>
+    <string name="prefs_theme_light">Açık</string>
+    <string name="prefs_theme_dark">Koyu</string>
+    <string name="prefs_view_mode_title">Varsayılan envanter görünümü</string>
+    <string name="prefs_view_grid">Izgara</string>
+    <string name="prefs_view_list">Liste</string>
+    <string name="prefs_section_behavior">Davranış</string>
+    <string name="prefs_confirm_delete_title">Silmeyi onayla</string>
+    <string name="prefs_confirm_delete_subtitle">Bir parçayı silmeden önce sor</string>
+    <string name="prefs_review_title">Değerlendirme istemleri</string>
+    <string name="prefs_review_subtitle">Uygulamayı değerlendirme hatırlatıcılarını devre dışı bırak</string>
+    <string name="dialog_theme_title">Tema</string>
+    <string name="dialog_view_mode_title">Varsayılan görünüm</string>
+
+    <!-- Data &amp; Backup -->
+    <string name="backup_title">Veri ve Yedekleme</string>
+    <string name="backup_section_backup">Yedekleme</string>
+    <string name="backup_export_title">Verileri dışa aktar (JSON)</string>
+    <string name="backup_export_subtitle">Parça listenizi cihaza kaydedin</string>
+    <string name="backup_export_chooser">Verileri dışa aktar</string>
+    <string name="backup_section_storage">Depolama</string>
+    <string name="backup_clear_cache_title">Fotoğraf önbelleğini temizle</string>
+    <string name="backup_clear_cache_subtitle">Geçici dosyaları kaldır</string>
+    <string name="backup_section_sync">Senkronizasyon</string>
+    <string name="backup_sync_title">Şimdi senkronize et</string>
+    <string name="backup_sync_subtitle">Değişiklikleri yüklemeye zorla</string>
+    <string name="backup_export_error">Dışa aktarma hatası: %s</string>
+    <string name="backup_cache_cleared">Önbellek temizlendi: %d MB boşaltıldı</string>
+
+    <!-- Help &amp; Feedback -->
+    <string name="help_title">Yardım ve Geri Bildirim</string>
+    <string name="help_section_faq">Sık Sorulan Sorular</string>
+    <string name="help_faq1_q">Senkronizasyon nasıl çalışır?</string>
+    <string name="help_faq1_a">İnternet bağlantısı olduğunda veriler otomatik senkronize edilir. Çevrimdışı modda değişiklikler yerel olarak kaydedilir ve bağlantı yeniden kurulduğunda yüklenir.</string>
+    <string name="help_faq2_q">Bir aile üyesini nasıl davet ederim?</string>
+    <string name="help_faq2_a">Gardırobu açın → üye simgesine dokunun → Davet et. Bağlantıyı veya kodu kişiye gönderin.</string>
+    <string name="help_faq3_q">Ücretsiz plana ne dahil?</string>
+    <string name="help_faq3_a">50 parça, 1 gardırob, parça başına 1 fotoğraf, yalnızca yerel depolama. Senkronizasyon ve paylaşımlı erişim için Premium gereklidir.</string>
+    <string name="help_faq4_q">Aboneliği nasıl iptal ederim?</string>
+    <string name="help_faq4_a">Google Play → Abonelikler → Tuckd → İptal et. Premium erişim ödenen dönem sonuna kadar devam eder.</string>
+    <string name="help_section_contact">İletişim</string>
+    <string name="help_support_title">Destek ile iletişime geçin</string>
+    <string name="help_support_subtitle">support@tuckd.app</string>
+    <string name="help_support_email_subject">Tuckd Support</string>
+    <string name="help_bug_title">Hata bildirin</string>
+    <string name="help_bug_subtitle">GitHub Issues</string>
+    <string name="help_section_rate">Uygulamayı değerlendirin</string>
+    <string name="help_rate_title">Tuckd\'yi değerlendirin</string>
+    <string name="help_rate_subtitle">Yorumunuz büyümemize yardımcı oluyor</string>
+    <string name="help_section_oss">Açık Kaynak</string>
+    <string name="help_github_title">GitHub</string>
+    <string name="help_github_subtitle">github.com/tuckdapp/tuckd</string>
+
+    <!-- Legal -->
+    <string name="legal_title">Gizlilik ve Koşullar</string>
+    <string name="legal_section_docs">Belgeler</string>
+    <string name="legal_privacy_title">Gizlilik Politikası</string>
+    <string name="legal_terms_title">Kullanım Koşulları</string>
+    <string name="legal_section_rights">Haklarınız</string>
+    <string name="legal_export_title">Verileri dışa aktar</string>
+    <string name="legal_export_subtitle">Verilerinizin bir kopyasını indirin</string>
+    <string name="legal_delete_title">Hesabı ve verileri sil</string>
+    <string name="legal_delete_subtitle">Her şeyi kalıcı olarak silin</string>
+    <string name="legal_section_subscription">Abonelik</string>
+    <string name="legal_subscription_title">Abonelik koşulları</string>
+    <string name="legal_subscription_subtitle">Ödeme, yenileme, Google Play üzerinden iptal</string>
+    <string name="legal_section_oss">Açık Kaynak Lisansları</string>
+    <string name="legal_oss_title">Açık kaynak kütüphane lisansları</string>
+
+    <!-- Invite List -->
+    <string name="invite_list_title">Davetler</string>
+    <string name="invite_list_empty_title">Aktif davet yok</string>
+    <string name="invite_list_uses_format">%1$d/%2$d kullanım · %3$s</string>
+    <string name="invite_list_expires_format">Son kullanma: %s</string>
+    <string name="invite_list_revoke_cd">İptal et</string>
+    <string name="invite_list_expired">Süresi doldu</string>
+
+    <!-- Subscription Status -->
+    <string name="subscription_next_billing">Sonraki ödeme: %s</string>
+    <string name="subscription_trial_expires">Son kullanma: %s</string>
+    <string name="subscription_trial_soon">Yakında</string>
+    <string name="subscription_free_limits">50 parça · 1 fotoğraf · 1 gardırob</string>
+    <string name="subscription_upgrade_btn">Premium\'a yükselt</string>
+    <string name="subscription_manage_google_play">Google Play\'de yönet</string>
+
+    <!-- Filter -->
+    <string name="filter_title">Filtreler</string>
+    <string name="filter_reset">Sıfırla</string>
+    <string name="filter_apply">Filtreleri uygula</string>
+    <string name="filter_item_type">Parça türü</string>
+    <string name="filter_location">Depolama yeri</string>
+    <string name="filter_size">Beden</string>
+    <string name="filter_tags">Etiketler</string>
+    <string name="filter_show_archived">Arşivlenenleri göster</string>
+
+    <!-- Paywall -->
+    <string name="paywall_premium_title">Tuckd Premium</string>
+    <string name="paywall_trigger_item_limit">50 parça limitine ulaşıldı. Sınırsız depolama için yükseltin.</string>
+    <string name="paywall_trigger_photo_limit">Ücretsiz plan parça başına 1 fotoğrafa izin veriyor. 3 fotoğraf için yükseltin.</string>
+    <string name="paywall_trigger_wardrobe_limit">Premium ile birden fazla gardırob oluşturun.</string>
+    <string name="paywall_trigger_share">Paylaşımlı gardırob erişimi yalnızca Premium\'da mevcuttur.</string>
+    <string name="paywall_trigger_trial_ending">Premium deneme süreniz bitiyor. Kesintisiz devam edin.</string>
+    <string name="paywall_trigger_manual">Tuckd\'nin en iyisinin kilidini açın</string>
+    <string name="paywall_feature_items">Sınırsız parça</string>
+    <string name="paywall_feature_photos">Parça başına 3 fotoğrafa kadar</string>
+    <string name="paywall_feature_sync">Cihazlar arası senkronizasyon</string>
+    <string name="paywall_feature_family">Aile paylaşımlı erişimi</string>
+    <string name="paywall_feature_wardrobes">10\'a kadar gardırob</string>
+    <string name="paywall_plan_annual">Yıllık plan</string>
+    <string name="paywall_plan_annual_price">$19,99 / yıl</string>
+    <string name="paywall_plan_annual_badge">%44 tasarruf</string>
+    <string name="paywall_plan_monthly">Aylık plan</string>
+    <string name="paywall_plan_monthly_price">$2,99 / ay</string>
+    <string name="paywall_start_btn">Premium\'a başla</string>
+    <string name="paywall_restore_btn">Satın almayı geri yükle</string>
+    <string name="paywall_legal_note">Google Play\'de istediğiniz zaman iptal edin.\nOtomatik yenileme dönem bitiminden 24 saat önce iptal edilir.</string>
+    <!-- Localization cleanup: validation and fallback errors -->
+    <string name="error_generic">Hata</string>
+    <string name="auth_sign_in_error">Giriş hatası</string>
+    <string name="detail_item_not_found">Öğe bulunamadı</string>
+    <string name="addedit_name_required">Bir ad girin</string>
+    <string name="addedit_type_required">Öğe türünü seçin</string>
+    <string name="addedit_no_active_wardrobe">Aktif gardırop yok</string>
+    <string name="addedit_save_error">Kaydetme hatası</string>
+    <string name="members_remove_message">%s gardıroba erişimini kaybedecek.</string>
+    <string name="invite_resolve_error">Davet bulunamadı</string>
+    <string name="invite_accept_error">Katılma hatası</string>
+    <string name="paywall_purchase_error">Satın alma hatası</string>
+    <string name="paywall_restore_not_found">Satın alma bulunamadı</string>
+    <string name="wardrobe_name_required">Gardırop adını girin</string>
+</resources>

@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tuckd</string>
+    <string name="app_tagline">Ваш умный гардероб</string>
+
+    <!-- Common -->
+    <string name="btn_back">Назад</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_delete">Удалить</string>
+    <string name="btn_done">Готово</string>
+    <string name="btn_continue">Продолжить</string>
+    <string name="btn_next">Далее</string>
+    <string name="btn_skip">Пропустить</string>
+    <string name="btn_retry">Повторить</string>
+    <string name="btn_apply">Применить</string>
+    <string name="label_premium">Premium</string>
+    <string name="msg_offline">Нет соединения · изменения сохраняются локально</string>
+
+    <!-- Auth -->
+    <string name="auth_sign_in_prompt">Войдите, чтобы начать</string>
+    <string name="auth_sign_in_google">Войти через Google</string>
+    <string name="auth_privacy_policy">Политика конф.</string>
+    <string name="auth_terms">Условия использования</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_page1_title">Найдите вещь мгновенно</string>
+    <string name="onboarding_page1_subtitle">Сфотографируйте одежду, добавьте теги и место хранения. Больше не нужно искать нужную вещь.</string>
+    <string name="onboarding_page2_title">Общий гардероб семьи</string>
+    <string name="onboarding_page2_subtitle">Поделитесь гардеробом с семьёй. Изменения видны всем в реальном времени.</string>
+    <string name="onboarding_page3_title">7 дней Premium бесплатно</string>
+    <string name="onboarding_page3_subtitle">Синхронизация, общий доступ и 3 фото на вещь — доступны прямо сейчас. Никаких обязательств.</string>
+    <string name="onboarding_cta_next">Далее</string>
+    <string name="onboarding_cta_create">Создать гардероб</string>
+    <string name="onboarding_join_code_title">Ввести код приглашения</string>
+    <string name="onboarding_join_code_label">Код приглашения</string>
+    <string name="onboarding_join_code_action">Ввести код приглашения</string>
+
+    <!-- Wardrobe Selector -->
+    <string name="wardrobe_selector_title">Мои гардеробы</string>
+    <string name="wardrobe_selector_empty_title">Нет гардеробов</string>
+    <string name="wardrobe_selector_empty_subtitle">Создайте свой первый гардероб или присоединитесь по приглашению</string>
+    <string name="wardrobe_create_btn">Создать гардероб</string>
+    <string name="wardrobe_join_btn_label">Присоединиться по коду</string>
+    <string name="wardrobe_join_code_label">Код (8 символов)</string>
+    <string name="wardrobe_join_confirm">Присоединиться</string>
+    <string name="wardrobe_role_owner">Владелец</string>
+    <string name="wardrobe_items_count">%d вещей</string>
+
+    <!-- Wardrobe Edit -->
+    <string name="wardrobe_edit_title">Редактировать</string>
+    <string name="wardrobe_new_title">Новый гардероб</string>
+    <string name="wardrobe_icon_label">Иконка</string>
+    <string name="wardrobe_name_label">Название *</string>
+    <string name="wardrobe_name_placeholder">Мой гардероб</string>
+    <string name="wardrobe_desc_label">Описание (необязательно)</string>
+    <string name="wardrobe_desc_placeholder">Летняя одежда, рабочая капсула…</string>
+    <string name="wardrobe_save_btn">Сохранить</string>
+
+    <!-- Home -->
+    <string name="home_search_placeholder">Поиск по гардеробу…</string>
+    <string name="home_empty_title">Гардероб пуст</string>
+    <string name="home_empty_subtitle">Добавьте первую вещь нажав «+»</string>
+    <string name="home_empty_cta">Добавить вещь</string>
+    <string name="home_no_results_title">Ничего не найдено</string>
+    <string name="home_no_results_subtitle">Попробуйте другой запрос</string>
+    <string name="cd_toggle_view">Переключить вид</string>
+    <string name="cd_members">Участники</string>
+    <string name="cd_archive">Архив</string>
+    <string name="cd_settings">Настройки</string>
+    <string name="cd_add_item">Добавить вещь</string>
+    <string name="cd_search_clear">Очистить</string>
+    <string name="cd_filters">Фильтры</string>
+
+    <!-- Detail -->
+    <string name="detail_menu_archive">В архив</string>
+    <string name="detail_menu_delete">Удалить</string>
+    <string name="detail_delete_title">Удалить вещь?</string>
+    <string name="detail_delete_message">Это действие нельзя отменить. Вещь и её фотографии будут удалены.</string>
+    <string name="detail_archived_msg">Перемещено в архив</string>
+    <string name="detail_type_label">Тип</string>
+    <string name="detail_size_label">Размер</string>
+    <string name="detail_season_label">Сезон</string>
+    <string name="detail_color_label">Цвет</string>
+    <string name="detail_brand_label">Бренд</string>
+    <string name="detail_tags_label">Теги</string>
+    <string name="detail_notes_label">Заметки</string>
+    <string name="cd_edit">Редактировать</string>
+    <string name="cd_more_menu">Меню</string>
+
+    <!-- Add / Edit Item -->
+    <string name="addedit_add_title">Добавить вещь</string>
+    <string name="addedit_edit_title">Редактировать вещь</string>
+    <string name="addedit_photos_label">Фото</string>
+    <string name="addedit_photo_btn">Фото</string>
+    <string name="addedit_name_label">Название *</string>
+    <string name="addedit_name_placeholder">Синяя джинсовая куртка</string>
+    <string name="addedit_type_label">Тип *</string>
+    <string name="addedit_size_label">Размер</string>
+    <string name="addedit_location_label">Место хранения</string>
+    <string name="addedit_season_label">Сезон</string>
+    <string name="addedit_tags_label">Теги</string>
+    <string name="addedit_color_label">Цвет</string>
+    <string name="addedit_brand_label">Бренд</string>
+    <string name="addedit_notes_label">Заметки</string>
+    <string name="addedit_photo_limit_msg">Максимум 1 фото на free. Upgrade для 3 фото</string>
+    <string name="cd_remove_photo">Удалить фото</string>
+    <string name="cd_save">Сохранить</string>
+    <string name="cd_remove_tag">Убрать тег</string>
+    <string name="season_winter">Зима</string>
+    <string name="season_spring">Весна</string>
+    <string name="season_summer">Лето</string>
+    <string name="season_fall">Осень</string>
+    <string name="season_all">Всесезонное</string>
+
+    <!-- Archive -->
+    <string name="archive_title">Архив</string>
+    <string name="archive_empty_title">Архив пуст</string>
+    <string name="archive_empty_subtitle">Здесь будут отображаться архивированные вещи</string>
+    <string name="archive_delete_title">Удалить навсегда?</string>
+    <string name="archive_delete_message">Вещь будет удалена без возможности восстановления.</string>
+    <string name="cd_unarchive">Восстановить</string>
+    <string name="cd_delete_forever">Удалить навсегда</string>
+
+    <!-- Members -->
+    <string name="members_title">Участники</string>
+    <string name="members_empty_title">Нет участников</string>
+    <string name="members_invite_btn">Пригласить</string>
+    <string name="members_remove_title">Удалить участника?</string>
+    <string name="members_leave_title">Покинуть гардероб?</string>
+    <string name="members_leave_message">Вы потеряете доступ к этому гардеробу.</string>
+    <string name="members_leave_btn">Покинуть</string>
+    <string name="members_leave_action">Покинуть гардероб</string>
+    <string name="members_you">(вы)</string>
+    <string name="role_owner">Владелец</string>
+    <string name="role_admin">Администратор</string>
+    <string name="role_member">Участник</string>
+    <string name="cd_invitations">Приглашения</string>
+    <string name="cd_remove_member">Удалить</string>
+
+    <!-- Invite Create -->
+    <string name="invite_create_title">Пригласить</string>
+    <string name="invite_settings_title">Настройки приглашения</string>
+    <string name="invite_role_label">Роль участника</string>
+    <string name="invite_uses_label">Использований: %d</string>
+    <string name="invite_expiry_label">Срок действия</string>
+    <string name="invite_expiry_24h">24ч</string>
+    <string name="invite_expiry_3d">3 дня</string>
+    <string name="invite_expiry_7d">7 дней</string>
+    <string name="invite_expiry_unlimited">Бессрочно</string>
+    <string name="invite_create_btn">Создать приглашение</string>
+    <string name="invite_created_title">Ссылка создана!</string>
+    <string name="invite_link_label">Ссылка</string>
+    <string name="invite_code_label">Код: %s</string>
+    <string name="invite_copy_code">Копировать код</string>
+    <string name="invite_share">Поделиться</string>
+    <string name="invite_share_text">Присоединяйся к моему гардеробу в Tuckd: %s</string>
+    <string name="invite_share_chooser">Поделиться приглашением</string>
+    <string name="invite_code_copied">Код скопирован</string>
+
+    <!-- Invite Accept -->
+    <string name="invite_accept_loading">Проверяем приглашение…</string>
+    <string name="invite_invalid_title">Приглашение недействительно</string>
+    <string name="invite_invalid_default">Ссылка истекла или уже была использована.</string>
+    <string name="invite_wardrobe_title">Приглашение в гардероб</string>
+    <string name="invite_role_prefix">Роль: %s</string>
+    <string name="invite_accept_btn">Принять приглашение</string>
+    <string name="invite_decline_btn">Отклонить</string>
+    <string name="invite_enter_code_title">Введите код приглашения</string>
+    <string name="invite_code_hint">Код (8 символов)</string>
+    <string name="invite_find_btn">Найти гардероб</string>
+    <string name="invite_wardrobe_default">Гардероб</string>
+
+    <!-- Access State -->
+    <string name="access_denied_title">Нет доступа</string>
+    <string name="access_denied_message">Вы потеряли доступ к этому гардеробу. Возможно, приглашение истекло или владелец отозвал доступ.</string>
+    <string name="access_switch_wardrobe">Выбрать другой гардероб</string>
+    <string name="access_sign_out">Выйти из аккаунта</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_section_account">Аккаунт</string>
+    <string name="settings_profile_default">Профиль</string>
+    <string name="settings_subscription_title">Подписка</string>
+    <string name="settings_subscription_premium">Premium активен</string>
+    <string name="settings_subscription_trial">Trial период</string>
+    <string name="settings_subscription_free">Free план</string>
+    <string name="settings_section_data">Данные и синхронизация</string>
+    <string name="settings_data_title">Данные и резервная копия</string>
+    <string name="settings_data_subtitle">Экспорт, импорт, кэш</string>
+    <string name="settings_section_app">Приложение</string>
+    <string name="settings_prefs_title">Настройки интерфейса</string>
+    <string name="settings_prefs_subtitle">Тема, вид списка, язык</string>
+    <string name="settings_section_support">Поддержка</string>
+    <string name="settings_help_title">Помощь и обратная связь</string>
+    <string name="settings_help_subtitle">FAQ, связаться с нами</string>
+    <string name="settings_legal_title">Конфиденциальность и условия</string>
+    <string name="settings_legal_subtitle">Политика, пользовательское соглашение</string>
+    <string name="settings_section_about">О приложении</string>
+    <string name="settings_version_title">Версия</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_no_name">Без имени</string>
+    <string name="profile_sign_out_label">Выйти из аккаунта</string>
+    <string name="profile_sign_out_btn">Выйти</string>
+    <string name="profile_sign_out_title">Выйти из аккаунта?</string>
+    <string name="profile_sign_out_message">Локальные данные сохранятся. При следующем входе они синхронизируются.</string>
+    <string name="profile_delete_account">Удалить аккаунт</string>
+    <string name="profile_delete_title">Удалить аккаунт?</string>
+    <string name="profile_delete_message">Все ваши данные, гардеробы и фотографии будут удалены навсегда. Это действие нельзя отменить.</string>
+    <string name="profile_delete_btn">Удалить аккаунт</string>
+
+    <!-- Preferences -->
+    <string name="prefs_title">Настройки интерфейса</string>
+    <string name="prefs_section_appearance">Внешний вид</string>
+    <string name="prefs_theme_title">Тема</string>
+    <string name="prefs_theme_system">Системная</string>
+    <string name="prefs_theme_light">Светлая</string>
+    <string name="prefs_theme_dark">Тёмная</string>
+    <string name="prefs_view_mode_title">Вид инвентаря по умолчанию</string>
+    <string name="prefs_view_grid">Сетка</string>
+    <string name="prefs_view_list">Список</string>
+    <string name="prefs_section_behavior">Поведение</string>
+    <string name="prefs_confirm_delete_title">Подтверждение удаления</string>
+    <string name="prefs_confirm_delete_subtitle">Спрашивать перед удалением вещи</string>
+    <string name="prefs_review_title">Запросы на оценку приложения</string>
+    <string name="prefs_review_subtitle">Отключить напоминания об оценке</string>
+    <string name="dialog_theme_title">Тема</string>
+    <string name="dialog_view_mode_title">Вид по умолчанию</string>
+
+    <!-- Data &amp; Backup -->
+    <string name="backup_title">Данные и резервная копия</string>
+    <string name="backup_section_backup">Резервная копия</string>
+    <string name="backup_export_title">Экспорт данных (JSON)</string>
+    <string name="backup_export_subtitle">Сохранить список вещей на устройство</string>
+    <string name="backup_export_chooser">Экспортировать данные</string>
+    <string name="backup_section_storage">Хранилище</string>
+    <string name="backup_clear_cache_title">Очистить кэш фото</string>
+    <string name="backup_clear_cache_subtitle">Удалить временные файлы</string>
+    <string name="backup_section_sync">Синхронизация</string>
+    <string name="backup_sync_title">Синхронизировать сейчас</string>
+    <string name="backup_sync_subtitle">Принудительно загрузить изменения</string>
+    <string name="backup_export_error">Ошибка экспорта: %s</string>
+    <string name="backup_cache_cleared">Кэш очищен: освобождено %d МБ</string>
+
+    <!-- Help &amp; Feedback -->
+    <string name="help_title">Помощь и обратная связь</string>
+    <string name="help_section_faq">Часто задаваемые вопросы</string>
+    <string name="help_faq1_q">Как работает синхронизация?</string>
+    <string name="help_faq1_a">Данные синхронизируются автоматически при наличии интернета. В офлайн-режиме изменения сохраняются локально и загружаются при восстановлении связи.</string>
+    <string name="help_faq2_q">Как пригласить члена семьи?</string>
+    <string name="help_faq2_a">Откройте нужный гардероб → нажмите иконку участников → «Пригласить». Отправьте ссылку или код участнику.</string>
+    <string name="help_faq3_q">Что входит в free план?</string>
+    <string name="help_faq3_a">50 вещей, 1 гардероб, 1 фото на вещь, только локальное хранение. Для синхронизации и общего доступа нужен Premium.</string>
+    <string name="help_faq4_q">Как отменить подписку?</string>
+    <string name="help_faq4_a">Перейдите в Google Play → Подписки → Tuckd → Отменить. Доступ к Premium сохраняется до конца оплаченного периода.</string>
+    <string name="help_section_contact">Контакты</string>
+    <string name="help_support_title">Написать в поддержку</string>
+    <string name="help_support_subtitle">support@gettuckd.app</string>
+    <string name="help_support_email_subject">Tuckd Support</string>
+    <string name="help_bug_title">Сообщить об ошибке</string>
+    <string name="help_bug_subtitle">GitHub Issues</string>
+    <string name="help_section_rate">Оценить приложение</string>
+    <string name="help_rate_title">Оценить Tuckd</string>
+    <string name="help_rate_subtitle">Ваш отзыв помогает нам расти</string>
+    <string name="help_section_oss">Open Source</string>
+    <string name="help_github_title">GitHub</string>
+    <string name="help_github_subtitle">github.com/tuckdapp/tuckd</string>
+
+    <!-- Legal -->
+    <string name="legal_title">Конфиденциальность и условия</string>
+    <string name="legal_section_docs">Документы</string>
+    <string name="legal_privacy_title">Политика конфиденциальности</string>
+    <string name="legal_terms_title">Пользовательское соглашение</string>
+    <string name="legal_section_rights">Ваши права</string>
+    <string name="legal_export_title">Экспорт данных</string>
+    <string name="legal_export_subtitle">Скачать копию ваших данных</string>
+    <string name="legal_delete_title">Удалить аккаунт и данные</string>
+    <string name="legal_delete_subtitle">Безвозвратно удалить всё</string>
+    <string name="legal_section_subscription">Подписка</string>
+    <string name="legal_subscription_title">Условия подписки</string>
+    <string name="legal_subscription_subtitle">Оплата, продление, отмена через Google Play</string>
+    <string name="legal_section_oss">Open Source Licenses</string>
+    <string name="legal_oss_title">Лицензии open source библиотек</string>
+
+    <!-- Invite List -->
+    <string name="invite_list_title">Приглашения</string>
+    <string name="invite_list_empty_title">Нет активных приглашений</string>
+    <string name="invite_list_uses_format">%1$d/%2$d использований · %3$s</string>
+    <string name="invite_list_expires_format">Истекает: %s</string>
+    <string name="invite_list_revoke_cd">Отозвать</string>
+    <string name="invite_list_expired">Истекло</string>
+
+    <!-- Subscription Status -->
+    <string name="subscription_next_billing">Следующее списание: %s</string>
+    <string name="subscription_trial_expires">Истекает: %s</string>
+    <string name="subscription_trial_soon">Скоро</string>
+    <string name="subscription_free_limits">50 вещей · 1 фото · 1 гардероб</string>
+    <string name="subscription_upgrade_btn">Upgrade до Premium</string>
+    <string name="subscription_manage_google_play">Управление в Google Play</string>
+
+    <!-- Filter -->
+    <string name="filter_title">Фильтры</string>
+    <string name="filter_reset">Сбросить</string>
+    <string name="filter_apply">Применить фильтры</string>
+    <string name="filter_item_type">Тип вещи</string>
+    <string name="filter_location">Место хранения</string>
+    <string name="filter_size">Размер</string>
+    <string name="filter_tags">Теги</string>
+    <string name="filter_show_archived">Показать архивированные</string>
+
+    <!-- Paywall -->
+    <string name="paywall_premium_title">Tuckd Premium</string>
+    <string name="paywall_trigger_item_limit">Достигнут лимит 50 вещей. Upgrade для безлимитного хранения.</string>
+    <string name="paywall_trigger_photo_limit">Free план позволяет 1 фото на вещь. Upgrade для 3 фото.</string>
+    <string name="paywall_trigger_wardrobe_limit">Создайте несколько гардеробов с Premium.</string>
+    <string name="paywall_trigger_share">Общий доступ к гардеробу доступен только в Premium.</string>
+    <string name="paywall_trigger_trial_ending">Ваш Premium trial заканчивается. Продолжите без прерываний.</string>
+    <string name="paywall_trigger_manual">Разблокируйте всё лучшее в Tuckd</string>
+    <string name="paywall_feature_items">Безлимитное количество вещей</string>
+    <string name="paywall_feature_photos">До 3 фото на вещь</string>
+    <string name="paywall_feature_sync">Синхронизация между устройствами</string>
+    <string name="paywall_feature_family">Общий доступ для семьи</string>
+    <string name="paywall_feature_wardrobes">До 10 гардеробов</string>
+    <string name="paywall_plan_annual">Годовой план</string>
+    <string name="paywall_plan_annual_price">$19.99 / год</string>
+    <string name="paywall_plan_annual_badge">Скидка 44%</string>
+    <string name="paywall_plan_monthly">Месячный план</string>
+    <string name="paywall_plan_monthly_price">$2.99 / месяц</string>
+    <string name="paywall_start_btn">Начать Premium</string>
+    <string name="paywall_restore_btn">Восстановить покупку</string>
+    <string name="paywall_legal_note">Отменить можно в любой момент в Google Play.\nАвтопродление отменяется за 24 часа до окончания.</string>
+    <!-- Localization cleanup: validation and fallback errors -->
+    <string name="error_generic">Ошибка</string>
+    <string name="auth_sign_in_error">Ошибка входа</string>
+    <string name="detail_item_not_found">Вещь не найдена</string>
+    <string name="addedit_name_required">Введите название</string>
+    <string name="addedit_type_required">Укажите тип вещи</string>
+    <string name="addedit_no_active_wardrobe">Нет активного гардероба</string>
+    <string name="addedit_save_error">Ошибка сохранения</string>
+    <string name="members_remove_message">%s потеряет доступ к гардеробу.</string>
+    <string name="invite_resolve_error">Не удалось найти приглашение</string>
+    <string name="invite_accept_error">Ошибка присоединения</string>
+    <string name="paywall_purchase_error">Ошибка покупки</string>
+    <string name="paywall_restore_not_found">Покупка не найдена</string>
+    <string name="wardrobe_name_required">Введите название гардероба</string>
+</resources>

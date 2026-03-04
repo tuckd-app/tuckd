@@ -1,0 +1,22 @@
+# Build artifacts
+.gradle/
+build/
+app/build/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Android
+local.properties
+*.jks
+*.keystore
+
+# Kotlin
+.kotlin/
+
+# Secrets
+google-services.json
+secrets.properties
+*.env
